@@ -1,0 +1,6 @@
+{
+  "name": "Resume Maker",
+  "description": "A comprehensive Resume Builder featuring professional ATS-friendly templates, drag-and-drop structural editors, real-time live preview, and a built-in AI Cover Letter Generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
